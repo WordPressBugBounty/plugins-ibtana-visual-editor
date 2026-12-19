@@ -2,9 +2,9 @@
 Contributors: VowelWeb
 Tags: website builder, gutenberg, One click demo Import, templates, page builder
 Requires at least: 5.2
-Tested up to: 6.9
+Tested up to: 7.2
 Requires PHP: 7.2
-Stable tag: 1.2.6.6
+Stable tag: 1.2.6.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,7 +25,7 @@ Ibtana isn't just a plugin; it's a community! Dive into a collection of stunning
 
 **Explore the Collection of Premium Theme (Starting from $21) - [Premium WordPress Themes](https://www.vwthemes.com/collections/premium-wordpress-themes)**
 
-**Get the 500+ WordPress Theme Bundle at just $119 - [WP Theme Bundle](https://www.vwthemes.com/products/wp-theme-bundle)**
+**Get the 500+ WordPress Theme Bundle at just $99 - [WP Theme Bundle](https://www.vwthemes.com/products/wp-theme-bundle)**
 
 ## WHAT THE PLUGIN DOES?
 
@@ -143,6 +143,11 @@ Add contact form to your page with reCaptcha.
 17. Carousel Block.
 
 == Changelog ==
+= 1.2.6.7 - 2026-12-19 =
+* **Updated** - Getting Started Banner Image with the new WP Theme Bundle price ($99).
+* **Updated** - Tested up to WordPress 7.2.
+* **Updated** - WP Theme Bundle price in the readme.
+
 = 1.2.6.6 - 2026-08-22 =
 * **Fixes** - Fixed free theme support popup not reflecting remote enable/disable status correctly, and reduced popup status cache duration.
 * **Fixes** - The popup status is now only requested for administrators who can see the popup, and no longer writes API responses to the PHP error log.
